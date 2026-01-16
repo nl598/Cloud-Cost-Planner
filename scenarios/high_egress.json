@@ -1,0 +1,13 @@
+{
+  "vms": [
+    {
+      "name": "api-1",
+      "size": "D2s_v5",
+      "hours_per_month": 730
+    }
+  ],
+  "storage": [],
+  "egress": {
+    "gb_per_month": 1500
+  }
+}

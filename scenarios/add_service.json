@@ -1,0 +1,29 @@
+{
+  "vms": [
+    {
+      "name": "api-1",
+      "size": "D2s_v5",
+      "hours_per_month": 730
+    },
+    {
+      "name": "db-1",
+      "size": "D4s_v5",
+      "hours_per_month": 730
+    },
+    {
+      "name": "worker-1",
+      "size": "D2s_v5",
+      "hours_per_month": 400
+    }
+  ],
+  "storage": [
+    {
+      "name": "data-disk",
+      "kind": "ssd",
+      "size_gb": 512
+    }
+  ],
+  "egress": {
+    "gb_per_month": 300
+  }
+}
